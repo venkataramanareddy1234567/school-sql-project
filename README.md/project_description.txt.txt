@@ -1,0 +1,28 @@
+School Management System – SQL Project
+
+Project Overview
+This project demonstrates SQL concepts using a school management database.
+It includes students, courses, and faculty data with analytical queries.
+
+Tables Used
+- student
+- courses
+- faculty
+
+SQL Concepts Covered
+- select, where, like, between
+- aggregate functions (count, avg, max, min)
+- group by and having
+- inner join
+- subqueries
+- case statements
+
+Key Insights
+- top performing students
+- course-wise student enrollment
+- faculty experience analysis
+- student performance classification
+
+Tools
+- mysql
+- mysql workbench
